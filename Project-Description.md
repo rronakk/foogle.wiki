@@ -20,3 +20,4 @@ Cancellation notification
 Reminder notification
 
 ## Mockups
+![image](https://user-images.githubusercontent.com/784788/42063425-9659decc-7aff-11e8-99d2-137471116f06.png)

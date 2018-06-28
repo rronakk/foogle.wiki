@@ -6,13 +6,17 @@ The event scheduler will boast multiple API’s, such as google calendar API, ta
 The features on this app will schedule and notify:
 
 **Scheduling :**
+
 Create Event
 Edit Events
 View Scheduled events.
 Add Notes per events.
 
 **Notification :**
+
+
 Event confirmation notification (Email / Text)
 Cancellation notification
-Reminder notification*
-*(this might be difficult without a server)
+Reminder notification
+
+## Mockups

@@ -41,7 +41,7 @@ We collect those data, and help other users to make decision.
 
 ### Team  : 
 
-Kunle Babatunde
-Michael Kim
-Sean Kim
-Ronak Ray
+- Kunle Babatunde
+- Michael Kim
+- Sean Kim
+- Ronak Ray

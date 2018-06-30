@@ -14,7 +14,7 @@ Just tell us
 - what you feel like eating.
 - what your budget is.
 
-we will provide you food items matching your search criteria near you.
+With the minimum amount of input from you, we will provide you food items matching your search criteria near you.
 
 **Still confused** ?
 * Swipe right all items , you may like. 

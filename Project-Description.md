@@ -5,7 +5,7 @@
 * Are you frustrated and exhausted of deciding what to eat for lunch/dinner?
 * You have a fixed budget or you are in mood for dish containing specific items ?
 * You get confused seeing more choices and options.
-* Above all, bored seeing same interface to pick you food ?
+* Above all, bored seeing same interface to pick your food ?
 
 ***
 ### TFF is the Solution : 

@@ -1,0 +1,34 @@
+# TFF : Tinder For Food
+
+### Problem : 
+
+* Are you frustrated and exhausted of deciding what to eat for lunch/dinner?
+* You have a fixed budget or you are in mood for dish containing specific items ?
+* You get confused seeing more choices and options.
+* Above all, bored seeing same interface to pick you food ?
+
+***
+### TFF is the Solution : 
+
+Just tell us 
+- what you feel like eating.
+- what your budget is.
+
+we will provide you food items matching your search criteria near you.
+
+**Still confused** ?
+* Swipe right all items , you may like. 
+* Swipe left items you don't like.
+
+We will present you curated list of all items you liked.
+You pick your favourite from your list (not ours).
+
+Enjoy your food date.
+
+After your food date, we ask user to rate their food and experience.
+We collect those data, and help other users to make decision.
+
+**Implementation Plan**
+- We plan to use Apis from Google Maps , Yelp, spoonacular , and dev locu
+
+

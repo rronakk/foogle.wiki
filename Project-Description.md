@@ -31,4 +31,7 @@ We collect those data, and help other users to make decision.
 **Implementation Plan**
 - We plan to use Apis from Google Maps , Yelp, spoonacular , and dev locu
 
+### User Journey : 
+
+![image](https://user-images.githubusercontent.com/784788/42122337-2febd310-7c0e-11e8-8af3-11755cdd0001.png)
 

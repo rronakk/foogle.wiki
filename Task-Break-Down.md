@@ -1,0 +1,18 @@
+- TFF
+    - Find APIs : @ronak - 07/02
+    - Location api : @kunle - ?
+    - Conditional Form to submit  
+        - if user wants to search or show random @sean - 07/01
+    - Selection page @sean - 07/01
+        - Slider to select items or drag and drop
+    - Results page: @mike - 07/01
+        - Show selected items
+        - Show item details
+            - Show rating of restaurant, Name , price, pictures
+    - stretch goals:
+        - Responsiveness.
+        - Add our own ratings.
+        - Login
+        - Ingredients APIs
+        - Animation
+        - 

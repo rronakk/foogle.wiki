@@ -39,3 +39,9 @@ We collect those data, and help other users to make decision.
 ![image](https://user-images.githubusercontent.com/784788/42122513-0738e81a-7c11-11e8-8bcd-34e195aca585.png)
 ![image](https://user-images.githubusercontent.com/784788/42122517-107a5ecc-7c11-11e8-9205-142467da0361.png)
 
+### Team  : 
+
+Kunle Babatunde
+Michael Kim
+Sean Kim
+Ronak Ray

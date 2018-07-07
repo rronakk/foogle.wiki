@@ -3,8 +3,11 @@ UFR - Ultimate Food Recommendation
 Hi Class,
 I, like many other people, am a hangry and indecisive person.
 I wanted something with chicken in it, but I'm tired of checking apps like Yelp or Grubhub to just find a list of restaurants...
+
 How frustrating... I just want to see what kind of food I can get.
+
 I really don't have this much time to waste...
+
 Honestly, I want an app to recommend me something to eat that catches my eye.
 
 
